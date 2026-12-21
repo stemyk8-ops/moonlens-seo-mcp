@@ -1,0 +1,50 @@
+{
+  "name": "moonlens-seo-mcp",
+  "version": "1.0.0",
+  "description": "Zero-backend local stdio MCP server for website SEO, AI GEO readiness, llms.txt, and AI crawler robots.txt auditing.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "moonlens-seo-mcp": "./src/index.js"
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE",
+    "smithery.yaml"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test \"tests/*.test.mjs\""
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "seo",
+    "geo",
+    "llms-txt",
+    "ai-crawler",
+    "robots-txt",
+    "moonlens"
+  ],
+  "author": {
+    "name": "晏柯（月光AI工作室）",
+    "url": "https://seo.xylzy.top/about/"
+  },
+  "homepage": "https://seo.xylzy.top/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/stemyk8-ops/moonlens-seo-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/stemyk8-ops/moonlens-seo-mcp/issues"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.25.0"
+  }
+}
