@@ -34,7 +34,7 @@ Focused deep inspection of `/robots.txt` for major AI crawlers:
   "mcpServers": {
     "moonlens-seo": {
       "command": "npx",
-      "args": ["-y", "moonlens-seo-mcp"]
+      "args": ["-y", "github:stemyk8-ops/moonlens-seo-mcp"]
     }
   }
 }
@@ -46,7 +46,7 @@ Focused deep inspection of `/robots.txt` for major AI crawlers:
   "mcpServers": {
     "moonlens-seo": {
       "command": "npx",
-      "args": ["-y", "moonlens-seo-mcp"]
+      "args": ["-y", "github:stemyk8-ops/moonlens-seo-mcp"]
     }
   }
 }
@@ -58,7 +58,7 @@ Focused deep inspection of `/robots.txt` for major AI crawlers:
   "mcpServers": {
     "moonlens-seo": {
       "command": "npx",
-      "args": ["-y", "moonlens-seo-mcp"]
+      "args": ["-y", "github:stemyk8-ops/moonlens-seo-mcp"]
     }
   }
 }

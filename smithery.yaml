@@ -8,5 +8,5 @@ startCommand:
   commandFunction: |-
     () => ({
       command: "npx",
-      args: ["-y", "moonlens-seo-mcp"]
+      args: ["-y", "github:stemyk8-ops/moonlens-seo-mcp"]
     })
