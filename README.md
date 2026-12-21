@@ -1,11 +1,14 @@
 # moonlens-seo-mcp
 
+[![moonlens-seo-mcp MCP server](https://glama.ai/mcp/servers/stemyk8-ops/moonlens-seo-mcp/badges/score.svg)](https://glama.ai/mcp/servers/stemyk8-ops/moonlens-seo-mcp)
+
 Zero-backend, local stdio **Model Context Protocol (MCP)** server for auditing website **SEO**, **AI GEO readiness**, **`llms.txt`**, and **AI crawler `robots.txt` rules** directly from Claude Desktop, Cursor, Windsurf, and other MCP-compatible AI clients.
 
 - **Web Workbench**: [https://seo.xylzy.top/](https://seo.xylzy.top/)
 - **AI Crawler Leaderboard**: [https://seo.xylzy.top/rank/](https://seo.xylzy.top/rank/)
 - **Author**: Yan Ke (Moonlight AI Studio) / 晏柯（月光AI工作室） — [About / 实名主页](https://seo.xylzy.top/about/)
 - **License**: MIT
+- **Glama MCP Listing**: [Browse moonlens-seo-mcp on Glama](https://glama.ai/mcp/servers/stemyk8-ops/moonlens-seo-mcp) — inspect its tools and quality score, or try it online with MCP Inspector.
 
 ## Why `moonlens-seo-mcp`?
 
